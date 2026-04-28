@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Level up App</title>
+  <link rel="stylesheet" href="fonts.css">
+</head>
+<body>
+
+<div id="userForm">
+  <h1>Welcome!dO iT - bOoSt YoUrSelf</h1>
+  <input type="text" id="name" placeholder="Enter your name"><br>
+  <input type="number" id="age" placeholder="Enter your age"><br>
+  <select id="gender">
+    <option value="">Select Gender</option>
+    <option>Male</option>
+    <option>Female</option>
+    <option>Other</option>
+  </select><br>
+  <button onclick="saveUser()">Start</button>
+</div>
+
+<div id="app" style="display:none;">
+  <h1 id="welcomeText"></h1>
+
+  <!-- Image -->
+  <img src="https://cdn.pixabay.com/photo/2017/01/31/13/14/checklist-2020336_1280.png" 
+       alt="Checklist" class="hero-img">
+
+  <input type="text" id="taskInput" placeholder="Enter task">
+  <button onclick="addTask()">Add Task</button>
+
+  <ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

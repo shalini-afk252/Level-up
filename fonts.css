@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+
+  /* Gradient Background */
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  height: 100vh;
+}
+
+/* Heading font */
+h1 {
+  font-family: 'Playfair Display', serif;
+}
+
+input, select, button {
+  padding: 10px;
+  margin: 8px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  background-color: #333;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #555;
+}
+
+li {
+  list-style: none;
+  margin: 10px;
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.hero-img {
+  width: 200px;
+  margin: 20px 0;
+}
